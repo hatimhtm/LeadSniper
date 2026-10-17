@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <img src="assets-readme/screenshot.jpg" alt="LeadSniper's overview, on desktop and on a phone" width="100%" />
+</p>
+
+<p align="center">
   <em><strong>An AI lead-generation engine for freelancers.</strong> Hand it a niche + a city; it queries Google Places, crawls each lead's website with Playwright, scores them across 23 factors, drafts personalised outreach with Gemini, and streams everything into a Next.js dashboard backed by Supabase real-time. ~7k LOC across a CLI scraper + dashboard. Built for the freelance prospecting workflow I wished existed.</em>
 </p>
 
